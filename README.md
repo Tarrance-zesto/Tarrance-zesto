@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there, I'm Tarrance-zesto 👋
 
-<!--
-**Tarrance-zesto/Tarrance-zesto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Second-Year Computer Science Student**  
+Currently exploring the world of software development and building a strong programming foundation.
 
-Here are some ideas to get you started:
+## 🧑‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Main programming language: **Java**
+- 🧠 Skills:  
+  - Data Structures & Algorithms  
+  - GUI development with **Swing**  
+  - File manipulation (reading & writing files)  
+  - Database management (read/write operations)  
+  - Multithreading  
+  - ...and more!
+- 🐍 **Learning:** Excited to dive into **Python** and expand my skillset.
+- 🤝 **Open to:** Participating in group projects and collaborating with other learners and developers.
+
+## ⚽ Outside of Coding
+
+- I'm a passionate football (soccer) fan and love playing the game whenever I get the chance.
+
+---
+
+> "Programming isn't about what you know; it's about what you can figure out."  
+> — Chris Pine
+
+---
