@@ -1,6 +1,6 @@
 # Hi there, I'm Tarrance-zesto 👋
 
-🎓 **Second-Year Computer Science Student**  
+🎓 **Third-Year Computer Science Student**  
 Currently exploring the world of software development and building a strong programming foundation.
 
 ## 🧑‍💻 About Me
